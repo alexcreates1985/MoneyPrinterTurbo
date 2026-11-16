@@ -1,0 +1,30 @@
+{
+  "direction": "Swiss precision: large measured numbers and sequential editorial comparisons",
+  "palette": {
+    "background": "#0c2030",
+    "ink": "#f4efdf",
+    "verified": "#91e3c3",
+    "unresolved": "#ffbd70"
+  },
+  "font": "DejaVu Sans Bold",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "scene_frames": 192,
+  "essential_text_region": [
+    216,
+    346,
+    864,
+    1248
+  ],
+  "safe_area_note": "Provisional editorial bounds only; not tested in platform apps",
+  "motion": "Hard cuts; short horizontal reveal of factual comparison bars; steady reading holds",
+  "exclusions": [
+    "No simulated footage",
+    "No decorative data count-up",
+    "No music",
+    "No unaligned speech subtitles"
+  ]
+}

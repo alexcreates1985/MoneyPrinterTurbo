@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-08",
+  "as_of": "2026-11-16",
   "launch": "2026-11-25",
   "actuals": {
     "views": null,
@@ -10,14 +10,16 @@
     "paid_commissions": null,
     "guide_sales": null
   },
-  "actuals_note": "Accounts not connected. Null means unavailable, never zero.",
+  "actuals_note": "Unavailable: no authenticated analytics or affiliate statement accessed this run. Null is not zero.",
   "blockers": [
-    "No qualifying S$50 retail FX quote",
-    "Food and transport comparables not verified",
-    "Social analytics, affiliate accounts and checkout not connected",
-    "ACRA decision before trading under brand name"
+    "Executable S$50 cash SELL quote with fees/minimum/denominations missing",
+    "Bangkok primary boat fare not retrieved",
+    "Narration, audio-aligned subtitles and per-video approval outstanding",
+    "Social analytics and affiliate payout evidence unavailable"
   ],
-  "automation": "Existing Monday 08:00 SGT Travel Content Factory updated. No successful run observed; daily/monthly tasks not yet configured.",
-  "deployment": "Existing Codespace on development branch with uncommitted changes; Streamlit port 8501 verified Private. New files not yet installed in Codespace.",
-  "production": "51.216-second review rendered using Edge TTS. Full basket pilot remains blocked. Human listening review pending."
+  "automation": "Existing weekly Travel Content Factory inspected; no changes or duplicate task created.",
+  "deployment": "Feature-branch records prepared; Codespace not deployed, reset or restarted. Private port status not retested; settings untouched.",
+  "production": "Three local silent 1080x1920 review animatics, 47.958333 seconds each; graphics inspected, ffprobe passed. Not final narrated exports.",
+  "latest_weekly_report": "weekly/2026-11-16/weekly-report.md",
+  "launch_status": "Proposal only; no public posting approved"
 }

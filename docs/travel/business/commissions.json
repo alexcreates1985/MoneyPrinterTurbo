@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-11-16",
+  "currency": null,
+  "recorded_bookings": null,
+  "completed_bookings": null,
+  "earned_commissions": null,
+  "paid_commissions": null,
+  "unpaid_balance": null,
+  "status": "Unavailable: no account export or statement accessible",
+  "transactions": [],
+  "transactions_note": "Empty means no imported records, not no activity. Record earned on qualifying completed transactions; paid only on payout evidence. Preserve original currency; FX translation requires separate documented basis."
+}

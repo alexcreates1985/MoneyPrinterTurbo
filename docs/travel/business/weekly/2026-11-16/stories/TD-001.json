@@ -1,0 +1,53 @@
+{
+  "id": "TD-001",
+  "slot": "2026-11-25T19:30:00+08:00",
+  "pillar": "SGD50",
+  "title": "S$50 river day: Singapore vs Bangkok — the comparison we cannot finish yet",
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "FX-01",
+    "FX-02"
+  ],
+  "blocker": "Bangkok primary fare and executable S$50 cash quote missing. No cheaper-city verdict authorised.",
+  "script": "Can fifty Singapore dollars buy a better river day in Singapore or Bangkok? Singapore River Cruise lists twenty-eight dollars for a forty-minute adult ride. That leaves twenty-two dollars before food or getting there. Bangkok's tourist boat is a hop-on, hop-off service, so these are different experiences. Here is the catch: I have not verified its current fare from readable primary evidence, or a cash quote usable for exactly fifty Singapore dollars. A posted exchange rate is not enough when fees and minimums are unknown. So there is no honest winner yet. Save this checklist: ticket, cash received, fees, then the full basket.",
+  "beats": [
+    [
+      "S$50 river day",
+      "Singapore vs Bangkok",
+      "Question, not verdict"
+    ],
+    [
+      "S$28",
+      "40-minute adult cruise",
+      "SRC-01 • standard published fare"
+    ],
+    [
+      "S$22 remains",
+      "Before food + access",
+      "50 − 28 = 22; not a full-day cost"
+    ],
+    [
+      "Different experiences",
+      "Cruise / hop-on hop-off",
+      "Not a matched service comparison"
+    ],
+    [
+      "Bangkok: unresolved",
+      "Fare + usable cash quote",
+      "No conversion or winning city"
+    ],
+    [
+      "Check the full basket",
+      "Ticket → cash → fees",
+      "Save the research checklist"
+    ]
+  ],
+  "duration_seconds": 48,
+  "format": "1080x1920, 24fps silent review animatic",
+  "approval_status": "Not approved",
+  "published": false,
+  "narration_status": "Script only; no recorded or synthesised voice",
+  "subtitle_status": "No speech-aligned subtitles without actual audio; supplied on-screen text and full script",
+  "word_count": 102
+}

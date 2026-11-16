@@ -1,0 +1,32 @@
+{
+  "TD-002-review.mp4": {
+    "duration_seconds": 47.958333,
+    "width": 1080,
+    "height": 1920,
+    "fps": "24/1",
+    "audio": false
+  },
+  "TD-003-review.mp4": {
+    "duration_seconds": 47.958333,
+    "width": 1080,
+    "height": 1920,
+    "fps": "24/1",
+    "audio": false
+  },
+  "TD-001-review.mp4": {
+    "duration_seconds": 47.958333,
+    "width": 1080,
+    "height": 1920,
+    "fps": "24/1",
+    "audio": false
+  },
+  "calendar_entries": 39,
+  "pillar_counts": {
+    "SGD50": 19,
+    "Price Intelligence": 10,
+    "Budget Itinerary": 10
+  },
+  "forecast_missing_inputs_propagate_null": true,
+  "visual_review": "All 18 states inspected in contact sheet; no clipped text observed. Main numerals readable; small source notes need larger phone review before release. Playback and listening not performed.",
+  "publication_ready": false
+}

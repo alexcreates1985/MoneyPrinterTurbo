@@ -1,0 +1,52 @@
+{
+  "id": "TD-003",
+  "slot": "2026-11-29T12:30:00+08:00",
+  "pillar": "Budget Itinerary",
+  "title": "Singapore: three garden stops, S$0 admission",
+  "source_ids": [
+    "SRC-05",
+    "SRC-06",
+    "SRC-07"
+  ],
+  "blocker": "Refresh closures; route is suggested sequence, walking times and accessibility not field tested; narration and approval outstanding.",
+  "script": "A Singapore garden afternoon does not need an attraction ticket at every stop. Here is a three-stop plan at Gardens by the Bay. Start with Serene Garden, then explore World of Plants, and finish at Sun Pavilion. Their official pages list free admission. That makes the entry total zero dollars for these three stops. It does not make the whole day free: transport, food, drinks and any paid attractions are separate. Give yourself an unhurried afternoon rather than racing a stopwatch, and check closures and weather before leaving. This is a suggested sequence, not a timed walking route. Save it for your next low-spend afternoon.",
+  "beats": [
+    [
+      "Three garden stops",
+      "S$0 admission",
+      "A low-spend Singapore afternoon"
+    ],
+    [
+      "01 • Serene Garden",
+      "Free admission",
+      "SRC-05 • official price"
+    ],
+    [
+      "02 • World of Plants",
+      "Free admission",
+      "SRC-06 • official price"
+    ],
+    [
+      "03 • Sun Pavilion",
+      "Free admission",
+      "SRC-07 • official price"
+    ],
+    [
+      "Entry total: S$0",
+      "Food + transport extra",
+      "Paid attractions excluded"
+    ],
+    [
+      "Save this afternoon",
+      "Check closures + weather",
+      "Suggested order • not a timed route"
+    ]
+  ],
+  "duration_seconds": 48,
+  "format": "1080x1920, 24fps silent review animatic",
+  "approval_status": "Not approved",
+  "published": false,
+  "narration_status": "Script only; no recorded or synthesised voice",
+  "subtitle_status": "No speech-aligned subtitles without actual audio; supplied on-screen text and full script",
+  "word_count": 105
+}
