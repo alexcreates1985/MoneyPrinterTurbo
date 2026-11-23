@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-11-23",
+  "status": "Editable planning model; not measured performance or income promise",
+  "videos": 39,
+  "inputs": {
+    "views_per_video": null,
+    "outbound_click_rate": null,
+    "booking_conversion_rate": null,
+    "completion_rate": null,
+    "average_booking_value": null,
+    "booking_currency": null,
+    "commission_rate": 0.08,
+    "commission_rate_scope": "Viator public headline only; use actual approved eligible basis",
+    "costs": null,
+    "payout_threshold": null,
+    "payout_lag_days": null
+  },
+  "formulas": {
+    "views": "videos * views_per_video",
+    "clicks": "views * outbound_click_rate",
+    "recorded_bookings": "clicks * booking_conversion_rate",
+    "completed_bookings": "recorded_bookings * completion_rate",
+    "earned": "completed_bookings * average_booking_value * commission_rate",
+    "paid": "Only recognised from statement or explicit scenario of threshold, timing and fees; never equal earned automatically",
+    "net": "earned - costs"
+  },
+  "outputs": {
+    "views": null,
+    "clicks": null,
+    "recorded_bookings": null,
+    "completed_bookings": null,
+    "earned": null,
+    "paid": null,
+    "net": null
+  }
+}

@@ -8,7 +8,7 @@
     "destination": "Singapore + Bangkok",
     "cta": "Save for trip planning",
     "research_status": "Bangkok primary fare and executable S$50 cash quote missing. No cheaper-city verdict authorised.",
-    "video_status": "48s silent review animatic; narration pending",
+    "video_status": "Revised 48s silent text-led review cut; not approved",
     "approval_status": "Not approved",
     "published": false,
     "platforms": [
@@ -19,7 +19,8 @@
     "actual_views": null,
     "legacy_pillar": "SGD50",
     "launch_status": "Proposed; explicit per-video approval required",
-    "preparation_path": "weekly/2026-11-16/stories/TD-001.md"
+    "preparation_path": "weekly/2026-11-23/stories/TD-001.md",
+    "research_checked_at": "2026-11-23"
   },
   {
     "id": "TD-002",
@@ -29,8 +30,8 @@
     "title": "Rome: when does the €8.50 day ticket beat singles?",
     "destination": "Rome",
     "cta": "Save for trip planning",
-    "research_status": "Refresh fares near proposed slot; record narration and obtain per-video approval.",
-    "video_status": "48s silent review animatic; narration pending",
+    "research_status": "Refresh source/closures within 24h of final approval; mobile platform preview and explicit approval required. Silent edition needs no voiceover.",
+    "video_status": "Revised 48s silent text-led review cut; not approved",
     "approval_status": "Not approved",
     "published": false,
     "platforms": [
@@ -41,7 +42,8 @@
     "actual_views": null,
     "legacy_pillar": "SGD50",
     "launch_status": "Proposed; explicit per-video approval required",
-    "preparation_path": "weekly/2026-11-16/stories/TD-002.md"
+    "preparation_path": "weekly/2026-11-23/stories/TD-002.md",
+    "research_checked_at": "2026-11-23"
   },
   {
     "id": "TD-003",
@@ -51,8 +53,8 @@
     "title": "Singapore: three garden stops, S$0 admission",
     "destination": "Singapore",
     "cta": "Save for trip planning",
-    "research_status": "Refresh closures; route is suggested sequence, walking times and accessibility not field tested; narration and approval outstanding.",
-    "video_status": "48s silent review animatic; narration pending",
+    "research_status": "Refresh source/closures within 24h of final approval; mobile platform preview and explicit approval required. Silent edition needs no voiceover.",
+    "video_status": "Revised 48s silent text-led review cut; not approved",
     "approval_status": "Not approved",
     "published": false,
     "platforms": [
@@ -63,7 +65,8 @@
     "actual_views": null,
     "legacy_pillar": "FX Reality",
     "launch_status": "Proposed; explicit per-video approval required",
-    "preparation_path": "weekly/2026-11-16/stories/TD-003.md"
+    "preparation_path": "weekly/2026-11-23/stories/TD-003.md",
+    "research_checked_at": "2026-11-23"
   },
   {
     "id": "TD-004",

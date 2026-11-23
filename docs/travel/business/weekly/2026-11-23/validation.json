@@ -1,0 +1,32 @@
+{
+  "TD-001": {
+    "duration_seconds": 48.0,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "24/1",
+    "audio": false,
+    "max_editorial_chars_per_second": 16.210526315789473
+  },
+  "TD-002": {
+    "duration_seconds": 48.0,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "24/1",
+    "audio": false,
+    "max_editorial_chars_per_second": 15.272727272727279
+  },
+  "TD-003": {
+    "duration_seconds": 48.0,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "24/1",
+    "audio": false,
+    "max_editorial_chars_per_second": 15.0
+  }
+}

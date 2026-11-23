@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "launch": "2026-11-25",
   "actuals": {
     "views": null,
@@ -14,12 +14,12 @@
   "blockers": [
     "Executable S$50 cash SELL quote with fees/minimum/denominations missing",
     "Bangkok primary boat fare not retrieved",
-    "Narration, audio-aligned subtitles and per-video approval outstanding",
+    "Final mobile preview, fresh sources and explicit per-video approval outstanding",
     "Social analytics and affiliate payout evidence unavailable"
   ],
   "automation": "Existing weekly Travel Content Factory inspected; no changes or duplicate task created.",
   "deployment": "Feature-branch records prepared; Codespace not deployed, reset or restarted. Private port status not retested; settings untouched.",
-  "production": "Three local silent 1080x1920 review animatics, 47.958333 seconds each; graphics inspected, ffprobe passed. Not final narrated exports.",
-  "latest_weekly_report": "weekly/2026-11-16/weekly-report.md",
+  "production": "Three revised silent text-led review cuts; final validation in weekly pack. No narration required for silent edition.",
+  "latest_weekly_report": "weekly/2026-11-23/weekly-report.md",
   "launch_status": "Proposal only; no public posting approved"
 }

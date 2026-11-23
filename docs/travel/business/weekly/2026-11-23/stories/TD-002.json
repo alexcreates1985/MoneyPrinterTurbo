@@ -1,0 +1,156 @@
+{
+  "id": "TD-002",
+  "slot": "2026-11-27T19:30:00+08:00",
+  "pillar": "Price Intelligence",
+  "title": "Rome: when does the €8.50 day ticket beat singles?",
+  "source_ids": [
+    "SRC-03",
+    "SRC-04"
+  ],
+  "blocker": "Refresh source/closures within 24h of final approval; mobile platform preview and explicit approval required. Silent edition needs no voiceover.",
+  "script": "Rome's day ticket can cost more than you need. ATAC lists a BIT ticket at one euro fifty, and the twenty-four-hour ticket at eight euros fifty. Five separately chargeable BIT tickets cost seven euros fifty. Six cost nine euros, so that is where the day ticket becomes cheaper. But count tickets, not every boarding: a BIT lasts one hundred minutes, with a single metro journey under its interchange rules. The day ticket runs from first validation and excludes the specified Fiumicino airport connections. Plan your actual journeys first. Save the five-versus-six test before buying. These are euro prices, not a Singapore-dollar cash conversion.",
+  "beats": [
+    [
+      "Rome ticket trap",
+      "A day ticket can cost more than you need.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "BIT: €1.50",
+      "ATAC’s single ticket has 100-minute validity.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "24 hours: €8.50",
+      "The pass runs from first validation.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "5 tickets: €7.50",
+      "Five separately chargeable BIT tickets cost less than the pass.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "6 tickets: €9",
+      "Six separately chargeable tickets cost more.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Save €0.50",
+      "The €8.50 pass beats six €1.50 tickets.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Count tickets",
+      "Not every bus boarding needs a new BIT.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Metro rule",
+      "BIT allows a single metro journey, with interchange rules.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Urban services",
+      "Specified Fiumicino airport connections are excluded.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Plan first",
+      "Compare your actual journeys before buying.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Euro prices only",
+      "No Singapore-dollar cash conversion is claimed.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Save: five vs six",
+      "Check ATAC again before travel. Prices checked 23 November.",
+      "Checked 23 Nov 2026"
+    ]
+  ],
+  "duration_seconds": 48,
+  "format": "1080x1920, 24fps; complete silent text-led review cut",
+  "approval_status": "Not approved",
+  "published": false,
+  "narration_status": "Deliberate silent edition; optional voice script retained",
+  "subtitle_status": "Timed editorial text supplied in VTT; no speech or alignment claim",
+  "word_count": 103,
+  "revision": "2026-11-23-r2",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.75,
+      "hook": "Rome ticket trap",
+      "text": "A day ticket can cost more than you need."
+    },
+    {
+      "start": 3.75,
+      "end": 7.375,
+      "hook": "BIT: €1.50",
+      "text": "ATAC’s single ticket has 100-minute validity."
+    },
+    {
+      "start": 7.375,
+      "end": 10.75,
+      "hook": "24 hours: €8.50",
+      "text": "The pass runs from first validation."
+    },
+    {
+      "start": 10.75,
+      "end": 15.958333333333334,
+      "hook": "5 tickets: €7.50",
+      "text": "Five separately chargeable BIT tickets cost less than the pass."
+    },
+    {
+      "start": 15.958333333333334,
+      "end": 19.75,
+      "hook": "6 tickets: €9",
+      "text": "Six separately chargeable tickets cost more."
+    },
+    {
+      "start": 19.75,
+      "end": 22.958333333333332,
+      "hook": "Save €0.50",
+      "text": "The €8.50 pass beats six €1.50 tickets."
+    },
+    {
+      "start": 22.958333333333332,
+      "end": 26.416666666666668,
+      "hook": "Count tickets",
+      "text": "Not every bus boarding needs a new BIT."
+    },
+    {
+      "start": 26.416666666666668,
+      "end": 30.916666666666668,
+      "hook": "Metro rule",
+      "text": "BIT allows a single metro journey, with interchange rules."
+    },
+    {
+      "start": 30.916666666666668,
+      "end": 35.333333333333336,
+      "hook": "Urban services",
+      "text": "Specified Fiumicino airport connections are excluded."
+    },
+    {
+      "start": 35.333333333333336,
+      "end": 38.833333333333336,
+      "hook": "Plan first",
+      "text": "Compare your actual journeys before buying."
+    },
+    {
+      "start": 38.833333333333336,
+      "end": 43.0,
+      "hook": "Euro prices only",
+      "text": "No Singapore-dollar cash conversion is claimed."
+    },
+    {
+      "start": 43.0,
+      "end": 48.0,
+      "hook": "Save: five vs six",
+      "text": "Check ATAC again before travel. Prices checked 23 November."
+    }
+  ]
+}
