@@ -1,0 +1,90 @@
+{
+  "id": "TD-006",
+  "slot": "2026-12-06T12:30:00+08:00",
+  "pillar": "Price Intelligence",
+  "title": "Four adults on Leonardo express: €40 versus €56",
+  "source_ids": [
+    "R30-TRAIN"
+  ],
+  "script": "Check the group fare before buying separate airport train tickets. The non-stop service connects Fiumicino Airport and Roma Termini. Four separate full-fare tickets add up to €56. Trenitalia lists four tickets bought in one transaction. That is €4 less per person in this four-adult example. Compare one-way travel for the same party and route. Children may qualify for free travel under the operator’s rules. Do not buy four adult fares for travellers who need fewer. Allow extra time for walking, waiting and airport procedures. Service changes and your actual journey date still matter. No SGD conversion or ticket availability is promised. Choose the right fare before paying. No booking made here.",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "hook": "Four adults to Rome?",
+      "text": "Check the group fare before buying separate airport train tickets."
+    },
+    {
+      "start": 4.5,
+      "end": 8.75,
+      "hook": "Leonardo express",
+      "text": "The non-stop service connects Fiumicino Airport and Roma Termini."
+    },
+    {
+      "start": 8.75,
+      "end": 12.166666666666666,
+      "hook": "Standard single: €14",
+      "text": "Four separate full-fare tickets add up to €56."
+    },
+    {
+      "start": 12.166666666666666,
+      "end": 15.875,
+      "hook": "Minigruppi: €40",
+      "text": "Trenitalia lists four tickets bought in one transaction."
+    },
+    {
+      "start": 15.875,
+      "end": 19.5,
+      "hook": "Difference: €16",
+      "text": "That is €4 less per person in this four-adult example."
+    },
+    {
+      "start": 19.5,
+      "end": 22.833333333333332,
+      "hook": "Same journey",
+      "text": "Compare one-way travel for the same party and route."
+    },
+    {
+      "start": 22.833333333333332,
+      "end": 27.333333333333332,
+      "hook": "Not every family saves",
+      "text": "Children may qualify for free travel under the operator’s rules."
+    },
+    {
+      "start": 27.333333333333332,
+      "end": 31.583333333333332,
+      "hook": "Check eligibility first",
+      "text": "Do not buy four adult fares for travellers who need fewer."
+    },
+    {
+      "start": 31.583333333333332,
+      "end": 36.125,
+      "hook": "Published ride: 32 minutes",
+      "text": "Allow extra time for walking, waiting and airport procedures."
+    },
+    {
+      "start": 36.125,
+      "end": 40.166666666666664,
+      "hook": "Check the departure",
+      "text": "Service changes and your actual journey date still matter."
+    },
+    {
+      "start": 40.166666666666664,
+      "end": 44.041666666666664,
+      "hook": "Euro calculation only",
+      "text": "No SGD conversion or ticket availability is promised."
+    },
+    {
+      "start": 44.041666666666664,
+      "end": 48.0,
+      "hook": "Save: four for €40",
+      "text": "Choose the right fare before paying. No booking made here."
+    }
+  ],
+  "duration_seconds": 48,
+  "approval_status": "Not approved",
+  "published": false,
+  "narration_status": "Silent edition; optional voice script needs natural-delivery timing test",
+  "format": "1080x1920 24fps review cut",
+  "blocker": "Final source refresh, platform preview and explicit approval required"
+}

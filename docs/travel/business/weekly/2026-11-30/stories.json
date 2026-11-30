@@ -1,0 +1,277 @@
+[
+  {
+    "id": "TD-004",
+    "slot": "2026-12-02T19:30:00+08:00",
+    "pillar": "SGD50",
+    "title": "Rome vs Florence: the transit line in an S$50 budget",
+    "source_ids": [
+      "R30-ROME",
+      "R30-FLO",
+      "R30-FLO-RULES",
+      "R30-FX"
+    ],
+    "script": "Start the S$50 comparison with one verified cost: urban tickets. ATAC gives this ticket 100 minutes of validity. The ordinary urban ticket lasts 90 minutes in Florence. That compares ticket prices, not identical travel benefits. Rome’s metro use is a single journey, with interchange rules. Contactless tickets exclude regional train use. One fare cannot tell you which whole day costs less. We still need an executable Singapore cash SELL quote. ZeroEx’s retrieved board is dated 26 November. Fees, minimum and exact S$50 eligibility are unconfirmed. Add meals, attractions and the journeys you will actually take. Euro fares are verified; no S$50 ticket count is claimed.",
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 4.583333333333333,
+        "hook": "Rome or Florence?",
+        "text": "Start the S$50 comparison with one verified cost: urban tickets."
+      },
+      {
+        "start": 4.583333333333333,
+        "end": 8.083333333333334,
+        "hook": "Rome BIT: €1.50",
+        "text": "ATAC gives this ticket 100 minutes of validity."
+      },
+      {
+        "start": 8.083333333333334,
+        "end": 11.875,
+        "hook": "Florence: €2",
+        "text": "The ordinary urban ticket lasts 90 minutes in Florence."
+      },
+      {
+        "start": 11.875,
+        "end": 15.791666666666666,
+        "hook": "A €0.50 gap",
+        "text": "That compares ticket prices, not identical travel benefits."
+      },
+      {
+        "start": 15.791666666666666,
+        "end": 20.041666666666668,
+        "hook": "Read the rules",
+        "text": "Rome’s metro use is a single journey, with interchange rules."
+      },
+      {
+        "start": 20.041666666666668,
+        "end": 23.541666666666668,
+        "hook": "Florence detail",
+        "text": "Contactless tickets exclude regional train use."
+      },
+      {
+        "start": 23.541666666666668,
+        "end": 27.5,
+        "hook": "Not a city verdict",
+        "text": "One fare cannot tell you which whole day costs less."
+      },
+      {
+        "start": 27.5,
+        "end": 31.583333333333332,
+        "hook": "S$50 stays pending",
+        "text": "We still need an executable Singapore cash SELL quote."
+      },
+      {
+        "start": 31.583333333333332,
+        "end": 34.833333333333336,
+        "hook": "Board ≠ cash",
+        "text": "ZeroEx’s retrieved board is dated 26 November."
+      },
+      {
+        "start": 34.833333333333336,
+        "end": 39.083333333333336,
+        "hook": "Unknown conditions",
+        "text": "Fees, minimum and exact S$50 eligibility are unconfirmed."
+      },
+      {
+        "start": 39.083333333333336,
+        "end": 43.708333333333336,
+        "hook": "Build a real basket",
+        "text": "Add meals, attractions and the journeys you will actually take."
+      },
+      {
+        "start": 43.708333333333336,
+        "end": 48.0,
+        "hook": "Save the comparison",
+        "text": "Euro fares are verified; no S$50 ticket count is claimed."
+      }
+    ],
+    "duration_seconds": 48,
+    "approval_status": "Not approved",
+    "published": false,
+    "narration_status": "Silent edition; optional voice script needs natural-delivery timing test",
+    "format": "1080x1920 24fps review cut",
+    "blocker": "Executable S$50 FX and full basket missing"
+  },
+  {
+    "id": "TD-005",
+    "slot": "2026-12-04T19:30:00+08:00",
+    "pillar": "Budget Itinerary",
+    "title": "Florence exterior walk: plan a €4 transit envelope",
+    "source_ids": [
+      "R30-FLO",
+      "R30-FLO-RULES",
+      "R30-PLACES"
+    ],
+    "script": "Plan an exterior walk instead of buying every attraction ticket. Use the bridge as your first sightseeing stop. Make the exterior your second stop; interiors are separate. This route has not been timed or accessibility-tested. Budget two ordinary €2 urban tickets, if your journeys qualify. One outward and one later return journey is the planning assumption. Florence validity begins with validation or activation. Extraurban sections may need a different fare. Interior visits are outside this plan and its transport subtotal. No meal price or full-day total has been verified here. Check service changes, access and weather before leaving. €4 is a transit allowance—not the cost of your whole day.",
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 4.166666666666667,
+        "hook": "Florence, slowly",
+        "text": "Plan an exterior walk instead of buying every attraction ticket."
+      },
+      {
+        "start": 4.166666666666667,
+        "end": 7.75,
+        "hook": "Start at Ponte Vecchio",
+        "text": "Use the bridge as your first sightseeing stop."
+      },
+      {
+        "start": 7.75,
+        "end": 12.125,
+        "hook": "Continue to Palazzo Pitti",
+        "text": "Make the exterior your second stop; interiors are separate."
+      },
+      {
+        "start": 12.125,
+        "end": 15.875,
+        "hook": "Suggested sequence",
+        "text": "This route has not been timed or accessibility-tested."
+      },
+      {
+        "start": 15.875,
+        "end": 20.208333333333332,
+        "hook": "Transit envelope: €4",
+        "text": "Budget two ordinary €2 urban tickets, if your journeys qualify."
+      },
+      {
+        "start": 20.208333333333332,
+        "end": 24.583333333333332,
+        "hook": "Why two tickets?",
+        "text": "One outward and one later return journey is the planning assumption."
+      },
+      {
+        "start": 24.583333333333332,
+        "end": 28.25,
+        "hook": "90 minutes each",
+        "text": "Florence validity begins with validation or activation."
+      },
+      {
+        "start": 28.25,
+        "end": 31.875,
+        "hook": "Check your actual route",
+        "text": "Extraurban sections may need a different fare."
+      },
+      {
+        "start": 31.875,
+        "end": 36.25,
+        "hook": "No museum admission",
+        "text": "Interior visits are outside this plan and its transport subtotal."
+      },
+      {
+        "start": 36.25,
+        "end": 39.958333333333336,
+        "hook": "Food is separate",
+        "text": "No meal price or full-day total has been verified here."
+      },
+      {
+        "start": 39.958333333333336,
+        "end": 44.041666666666664,
+        "hook": "Keep some flexibility",
+        "text": "Check service changes, access and weather before leaving."
+      },
+      {
+        "start": 44.041666666666664,
+        "end": 48.0,
+        "hook": "Save the route idea",
+        "text": "€4 is a transit allowance—not the cost of your whole day."
+      }
+    ],
+    "duration_seconds": 48,
+    "approval_status": "Not approved",
+    "published": false,
+    "narration_status": "Silent edition; optional voice script needs natural-delivery timing test",
+    "format": "1080x1920 24fps review cut",
+    "blocker": "Final source refresh, platform preview and explicit approval required"
+  },
+  {
+    "id": "TD-006",
+    "slot": "2026-12-06T12:30:00+08:00",
+    "pillar": "Price Intelligence",
+    "title": "Four adults on Leonardo express: €40 versus €56",
+    "source_ids": [
+      "R30-TRAIN"
+    ],
+    "script": "Check the group fare before buying separate airport train tickets. The non-stop service connects Fiumicino Airport and Roma Termini. Four separate full-fare tickets add up to €56. Trenitalia lists four tickets bought in one transaction. That is €4 less per person in this four-adult example. Compare one-way travel for the same party and route. Children may qualify for free travel under the operator’s rules. Do not buy four adult fares for travellers who need fewer. Allow extra time for walking, waiting and airport procedures. Service changes and your actual journey date still matter. No SGD conversion or ticket availability is promised. Choose the right fare before paying. No booking made here.",
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 4.5,
+        "hook": "Four adults to Rome?",
+        "text": "Check the group fare before buying separate airport train tickets."
+      },
+      {
+        "start": 4.5,
+        "end": 8.75,
+        "hook": "Leonardo express",
+        "text": "The non-stop service connects Fiumicino Airport and Roma Termini."
+      },
+      {
+        "start": 8.75,
+        "end": 12.166666666666666,
+        "hook": "Standard single: €14",
+        "text": "Four separate full-fare tickets add up to €56."
+      },
+      {
+        "start": 12.166666666666666,
+        "end": 15.875,
+        "hook": "Minigruppi: €40",
+        "text": "Trenitalia lists four tickets bought in one transaction."
+      },
+      {
+        "start": 15.875,
+        "end": 19.5,
+        "hook": "Difference: €16",
+        "text": "That is €4 less per person in this four-adult example."
+      },
+      {
+        "start": 19.5,
+        "end": 22.833333333333332,
+        "hook": "Same journey",
+        "text": "Compare one-way travel for the same party and route."
+      },
+      {
+        "start": 22.833333333333332,
+        "end": 27.333333333333332,
+        "hook": "Not every family saves",
+        "text": "Children may qualify for free travel under the operator’s rules."
+      },
+      {
+        "start": 27.333333333333332,
+        "end": 31.583333333333332,
+        "hook": "Check eligibility first",
+        "text": "Do not buy four adult fares for travellers who need fewer."
+      },
+      {
+        "start": 31.583333333333332,
+        "end": 36.125,
+        "hook": "Published ride: 32 minutes",
+        "text": "Allow extra time for walking, waiting and airport procedures."
+      },
+      {
+        "start": 36.125,
+        "end": 40.166666666666664,
+        "hook": "Check the departure",
+        "text": "Service changes and your actual journey date still matter."
+      },
+      {
+        "start": 40.166666666666664,
+        "end": 44.041666666666664,
+        "hook": "Euro calculation only",
+        "text": "No SGD conversion or ticket availability is promised."
+      },
+      {
+        "start": 44.041666666666664,
+        "end": 48.0,
+        "hook": "Save: four for €40",
+        "text": "Choose the right fare before paying. No booking made here."
+      }
+    ],
+    "duration_seconds": 48,
+    "approval_status": "Not approved",
+    "published": false,
+    "narration_status": "Silent edition; optional voice script needs natural-delivery timing test",
+    "format": "1080x1920 24fps review cut",
+    "blocker": "Final source refresh, platform preview and explicit approval required"
+  }
+]

@@ -20,7 +20,9 @@
     "legacy_pillar": "SGD50",
     "launch_status": "Proposed; explicit per-video approval required",
     "preparation_path": "weekly/2026-11-23/stories/TD-001.md",
-    "research_checked_at": "2026-11-23"
+    "research_checked_at": "2026-11-23",
+    "slot_review": "Past proposed slot; no approval or publication evidence found as of 30 November",
+    "external_publication_status": "Unverified; no account access"
   },
   {
     "id": "TD-002",
@@ -43,7 +45,9 @@
     "legacy_pillar": "SGD50",
     "launch_status": "Proposed; explicit per-video approval required",
     "preparation_path": "weekly/2026-11-23/stories/TD-002.md",
-    "research_checked_at": "2026-11-23"
+    "research_checked_at": "2026-11-23",
+    "slot_review": "Past proposed slot; no approval or publication evidence found as of 30 November",
+    "external_publication_status": "Unverified; no account access"
   },
   {
     "id": "TD-003",
@@ -66,19 +70,21 @@
     "legacy_pillar": "FX Reality",
     "launch_status": "Proposed; explicit per-video approval required",
     "preparation_path": "weekly/2026-11-23/stories/TD-003.md",
-    "research_checked_at": "2026-11-23"
+    "research_checked_at": "2026-11-23",
+    "slot_review": "Past proposed slot; no approval or publication evidence found as of 30 November",
+    "external_publication_status": "Unverified; no account access"
   },
   {
     "id": "TD-004",
     "publish_at": "2026-12-02T19:30:00+08:00",
     "week": 2,
     "pillar": "SGD50",
-    "title": "How far does S$50 go in Rome?",
-    "destination": "Singapore + Rome",
-    "cta": "Save Rome budget guide",
-    "research_status": "Research required",
-    "video_status": "Planned but not started",
-    "approval_status": "Not requested",
+    "title": "Rome vs Florence: the transit line in an S$50 budget",
+    "destination": "Rome + Florence",
+    "cta": "Save for trip planning",
+    "research_status": "Executable S$50 FX and full basket missing",
+    "video_status": "48s silent review cut",
+    "approval_status": "Not approved",
     "published": false,
     "platforms": [
       "Instagram",
@@ -87,19 +93,21 @@
     ],
     "actual_views": null,
     "legacy_pillar": "Italy POV",
-    "launch_status": "Proposed; explicit per-video approval required"
+    "launch_status": "Proposed; explicit per-video approval required",
+    "preparation_path": "weekly/2026-11-30/stories/TD-004.md",
+    "research_checked_at": "2026-11-30"
   },
   {
     "id": "TD-005",
     "publish_at": "2026-12-04T19:30:00+08:00",
     "week": 2,
-    "pillar": "SGD50",
-    "title": "Coffee and lunch: Singapore vs Florence",
-    "destination": "Singapore + Florence",
-    "cta": "Free Italy costs",
-    "research_status": "Research required",
-    "video_status": "Planned but not started",
-    "approval_status": "Not requested",
+    "pillar": "Budget Itinerary",
+    "title": "Florence exterior walk: plan a €4 transit envelope",
+    "destination": "Florence",
+    "cta": "Save for trip planning",
+    "research_status": "Final source refresh, platform preview and explicit approval required",
+    "video_status": "48s silent review cut",
+    "approval_status": "Not approved",
     "published": false,
     "platforms": [
       "Instagram",
@@ -108,19 +116,21 @@
     ],
     "actual_views": null,
     "legacy_pillar": "Italy POV",
-    "launch_status": "Proposed; explicit per-video approval required"
+    "launch_status": "Proposed; explicit per-video approval required",
+    "preparation_path": "weekly/2026-11-30/stories/TD-005.md",
+    "research_checked_at": "2026-11-30"
   },
   {
     "id": "TD-006",
     "publish_at": "2026-12-06T12:30:00+08:00",
     "week": 2,
     "pillar": "Price Intelligence",
-    "title": "What do Italian train tickets really cost?",
-    "destination": "Italy",
-    "cta": "Subscribe for guide",
-    "research_status": "Research required",
-    "video_status": "Planned but not started",
-    "approval_status": "Not requested",
+    "title": "Four adults on Leonardo express: €40 versus €56",
+    "destination": "Rome",
+    "cta": "Save for trip planning",
+    "research_status": "Final source refresh, platform preview and explicit approval required",
+    "video_status": "48s silent review cut",
+    "approval_status": "Not approved",
     "published": false,
     "platforms": [
       "Instagram",
@@ -129,7 +139,9 @@
     ],
     "actual_views": null,
     "legacy_pillar": "Price Check",
-    "launch_status": "Proposed; explicit per-video approval required"
+    "launch_status": "Proposed; explicit per-video approval required",
+    "preparation_path": "weekly/2026-11-30/stories/TD-006.md",
+    "research_checked_at": "2026-11-30"
   },
   {
     "id": "TD-007",
@@ -156,8 +168,8 @@
     "id": "TD-008",
     "publish_at": "2026-12-11T19:30:00+08:00",
     "week": 3,
-    "pillar": "Budget Itinerary",
-    "title": "Tokyo walking-day budget: separate hotel and day-spend envelopes",
+    "pillar": "SGD50",
+    "title": "S$50 Tokyo versus Singapore: separate hotel costs from the day basket",
     "destination": "Tokyo",
     "cta": "Tokyo guide waitlist",
     "research_status": "Research required",
@@ -171,7 +183,8 @@
     ],
     "actual_views": null,
     "legacy_pillar": "Budget Trap",
-    "launch_status": "Proposed; explicit per-video approval required"
+    "launch_status": "Proposed; explicit per-video approval required",
+    "planning_note": "Reclassified from itinerary to comparison to balance TD-005 itinerary; unproduced proposal only"
   },
   {
     "id": "TD-009",
