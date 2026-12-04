@@ -1,0 +1,24 @@
+{
+  "as_of": "2026-11-30",
+  "launch": "2026-11-25",
+  "actuals": {
+    "views": null,
+    "clicks": null,
+    "recorded_bookings": null,
+    "completed_bookings": null,
+    "earned_commissions": null,
+    "paid_commissions": null,
+    "guide_sales": null
+  },
+  "actuals_note": "Unavailable: no authenticated analytics or affiliate statement accessed this run. Null is not zero.",
+  "blockers": [
+    "Executable S$50 retail SELL quote and completed matched basket missing",
+    "Final phone/platform preview and per-video approval absent",
+    "Analytics, affiliate tracking and earned/paid statements unavailable"
+  ],
+  "automation": "Existing weekly Travel Content Factory inspected; no changes or duplicate task created.",
+  "deployment": "Feature-branch records prepared; Codespace not deployed, reset or restarted. Private port status not retested; settings untouched.",
+  "production": "TD-004–006 prepared as silent 48s review cuts; see validation.json",
+  "latest_weekly_report": "weekly/2026-11-30/weekly-report.md",
+  "launch_status": "25 November was proposed; no approval/publication evidence found. Next proposed slots 2/4/6 December."
+}

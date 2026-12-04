@@ -1,0 +1,134 @@
+[
+  {
+    "id": "R30-ROME",
+    "url": "https://www.atac.roma.it/en/tickets-and-passes/bit",
+    "publisher": "ATAC",
+    "claim": "BIT €1.50; 100 minutes. Single metro journey under interchange rules.",
+    "value": 1.5,
+    "currency": "EUR",
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-FLO",
+    "url": "https://www.at-bus.it/it/ticket/biglietti-urbani/biglietto-urbano-capoluogo",
+    "publisher": "Autolinee Toscane",
+    "claim": "Urbano capoluogo €2; Florence validity 90 minutes. Contactless excludes regional train use.",
+    "value": 2,
+    "currency": "EUR",
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-FLO-RULES",
+    "url": "https://www.at-bus.it/it/bigliettieabbonamenti",
+    "publisher": "Autolinee Toscane",
+    "claim": "Florence ticket includes eligible urban bus/tram journeys; validate or activate. No guarantee for every route.",
+    "value": null,
+    "currency": null,
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-PLACES",
+    "url": "https://www.destinationflorence.com/it/esperienze-itinerari/firenze-rilievo",
+    "publisher": "Destination Florence / Comune project",
+    "claim": "Confirms Ponte Vecchio and Palazzo Pitti locations. Proposed exterior walk is editorial, not a measured route or admission claim.",
+    "value": null,
+    "currency": null,
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-TRAIN",
+    "url": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/leonardo-express.html",
+    "publisher": "Trenitalia",
+    "claim": "Leonardo express €14 single; four tickets in one Minigruppi transaction €40. Termini–Fiumicino non-stop, published 32 minutes. Check child concessions before choosing.",
+    "value": 14,
+    "currency": "EUR",
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-FX",
+    "url": "https://zeroex.com.sg/live/index.php/rate_list",
+    "publisher": "ZeroEx",
+    "claim": "Foreign-currency SELL board timestamp 26 November 2026 13:51:52; timezone not printed; not executable S$50 evidence.",
+    "value": null,
+    "currency": null,
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-OUTLET",
+    "url": "https://zeroex.com.sg/",
+    "publisher": "ZeroEx",
+    "claim": "Listed contact outlet #B1-02, 20 Woodlands North Coast Road, Singapore 737668; execution at outlet unconfirmed.",
+    "value": null,
+    "currency": null,
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-VIATOR",
+    "url": "https://partnerresources.viator.com/",
+    "publisher": "Viator",
+    "claim": "Public 8% completed-booking commission and 30-day attribution. No follower minimum. Does not establish account approval.",
+    "value": null,
+    "currency": null,
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-TP",
+    "url": "https://support.travelpayouts.com/hc/en-us/articles/203956053-Travelpayouts-Affiliate-Agreement-The-public-offer",
+    "publisher": "Travelpayouts",
+    "claim": "Registering accepts agreement; advertiser enrolment accepts additional terms. No submission authorised.",
+    "value": null,
+    "currency": null,
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-TP-PAYOUT",
+    "url": "https://support.travelpayouts.com/hc/en-us/articles/360012173160-What-is-the-minimum-payout-amount-and-how-does-it-work",
+    "publisher": "Travelpayouts",
+    "claim": "Payout minimum is method/account dependent; no verified threshold for this account.",
+    "value": null,
+    "currency": null,
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-TREND",
+    "url": "https://ads.tiktok.com/creative/creativeCenter/trends/hashtag?period=7&region=SG",
+    "publisher": "TikTok",
+    "claim": "Public SG snapshot shows PSLE and GTA6, not evidence of travel-specific demand. No travel-volume or growth claim adopted.",
+    "value": null,
+    "currency": null,
+    "retrieved_on": "2026-11-30",
+    "status": "primary_page_retrieved",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  },
+  {
+    "id": "R30-REJECT-OLD",
+    "url": "https://cultura.gov.it/luogo/pantheon",
+    "publisher": "Italian Ministry of Culture",
+    "claim": "Search-index evidence says €7 from July 2026; historical €5 pages conflict. Direct page timed out; not used in this week’s scripts.",
+    "value": 7,
+    "currency": "EUR",
+    "retrieved_on": "2026-11-30",
+    "status": "primary_search_excerpt_only_not_used",
+    "refresh_required": "Within 24h of final approval; FX must also confirm exact S$50 execution"
+  }
+]

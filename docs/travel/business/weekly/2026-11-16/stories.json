@@ -1,0 +1,158 @@
+[
+  {
+    "id": "TD-001",
+    "slot": "2026-11-25T19:30:00+08:00",
+    "pillar": "SGD50",
+    "title": "S$50 river day: Singapore vs Bangkok — the comparison we cannot finish yet",
+    "source_ids": [
+      "SRC-01",
+      "SRC-02",
+      "FX-01",
+      "FX-02"
+    ],
+    "blocker": "Bangkok primary fare and executable S$50 cash quote missing. No cheaper-city verdict authorised.",
+    "script": "Can fifty Singapore dollars buy a better river day in Singapore or Bangkok? Singapore River Cruise lists twenty-eight dollars for a forty-minute adult ride. That leaves twenty-two dollars before food or getting there. Bangkok's tourist boat is a hop-on, hop-off service, so these are different experiences. Here is the catch: I have not verified its current fare from readable primary evidence, or a cash quote usable for exactly fifty Singapore dollars. A posted exchange rate is not enough when fees and minimums are unknown. So there is no honest winner yet. Save this checklist: ticket, cash received, fees, then the full basket.",
+    "beats": [
+      [
+        "S$50 river day",
+        "Singapore vs Bangkok",
+        "Question, not verdict"
+      ],
+      [
+        "S$28",
+        "40-minute adult cruise",
+        "SRC-01 • standard published fare"
+      ],
+      [
+        "S$22 remains",
+        "Before food + access",
+        "50 − 28 = 22; not a full-day cost"
+      ],
+      [
+        "Different experiences",
+        "Cruise / hop-on hop-off",
+        "Not a matched service comparison"
+      ],
+      [
+        "Bangkok: unresolved",
+        "Fare + usable cash quote",
+        "No conversion or winning city"
+      ],
+      [
+        "Check the full basket",
+        "Ticket → cash → fees",
+        "Save the research checklist"
+      ]
+    ],
+    "duration_seconds": 48,
+    "format": "1080x1920, 24fps silent review animatic",
+    "approval_status": "Not approved",
+    "published": false,
+    "narration_status": "Script only; no recorded or synthesised voice",
+    "subtitle_status": "No speech-aligned subtitles without actual audio; supplied on-screen text and full script",
+    "word_count": 102
+  },
+  {
+    "id": "TD-002",
+    "slot": "2026-11-27T19:30:00+08:00",
+    "pillar": "Price Intelligence",
+    "title": "Rome: when does the €8.50 day ticket beat singles?",
+    "source_ids": [
+      "SRC-03",
+      "SRC-04"
+    ],
+    "blocker": "Refresh fares near proposed slot; record narration and obtain per-video approval.",
+    "script": "Rome's day ticket can cost more than you need. ATAC lists a BIT ticket at one euro fifty, and the twenty-four-hour ticket at eight euros fifty. Five separately chargeable BIT tickets cost seven euros fifty. Six cost nine euros, so that is where the day ticket becomes cheaper. But count tickets, not every boarding: a BIT lasts one hundred minutes, with a single metro journey under its interchange rules. The day ticket runs from first validation and excludes the specified Fiumicino airport connections. Plan your actual journeys first. Save the five-versus-six test before buying. These are euro prices, not a Singapore-dollar cash conversion.",
+    "beats": [
+      [
+        "Rome ticket test",
+        "€8.50 or singles?",
+        "ATAC • checked 16 Nov 2026"
+      ],
+      [
+        "One BIT = €1.50",
+        "100-minute validity",
+        "Metro: single journey + interchange rules"
+      ],
+      [
+        "5 tickets = €7.50",
+        "Singles cost less",
+        "Separately chargeable BIT tickets"
+      ],
+      [
+        "6 tickets = €9.00",
+        "24h ticket: €8.50",
+        "Pass saves €0.50 in this example"
+      ],
+      [
+        "Count tickets",
+        "Not every boarding",
+        "Airport exclusions apply"
+      ],
+      [
+        "Save: five vs six",
+        "Plan first, then buy",
+        "EUR only • no SGD conversion"
+      ]
+    ],
+    "duration_seconds": 48,
+    "format": "1080x1920, 24fps silent review animatic",
+    "approval_status": "Not approved",
+    "published": false,
+    "narration_status": "Script only; no recorded or synthesised voice",
+    "subtitle_status": "No speech-aligned subtitles without actual audio; supplied on-screen text and full script",
+    "word_count": 103
+  },
+  {
+    "id": "TD-003",
+    "slot": "2026-11-29T12:30:00+08:00",
+    "pillar": "Budget Itinerary",
+    "title": "Singapore: three garden stops, S$0 admission",
+    "source_ids": [
+      "SRC-05",
+      "SRC-06",
+      "SRC-07"
+    ],
+    "blocker": "Refresh closures; route is suggested sequence, walking times and accessibility not field tested; narration and approval outstanding.",
+    "script": "A Singapore garden afternoon does not need an attraction ticket at every stop. Here is a three-stop plan at Gardens by the Bay. Start with Serene Garden, then explore World of Plants, and finish at Sun Pavilion. Their official pages list free admission. That makes the entry total zero dollars for these three stops. It does not make the whole day free: transport, food, drinks and any paid attractions are separate. Give yourself an unhurried afternoon rather than racing a stopwatch, and check closures and weather before leaving. This is a suggested sequence, not a timed walking route. Save it for your next low-spend afternoon.",
+    "beats": [
+      [
+        "Three garden stops",
+        "S$0 admission",
+        "A low-spend Singapore afternoon"
+      ],
+      [
+        "01 • Serene Garden",
+        "Free admission",
+        "SRC-05 • official price"
+      ],
+      [
+        "02 • World of Plants",
+        "Free admission",
+        "SRC-06 • official price"
+      ],
+      [
+        "03 • Sun Pavilion",
+        "Free admission",
+        "SRC-07 • official price"
+      ],
+      [
+        "Entry total: S$0",
+        "Food + transport extra",
+        "Paid attractions excluded"
+      ],
+      [
+        "Save this afternoon",
+        "Check closures + weather",
+        "Suggested order • not a timed route"
+      ]
+    ],
+    "duration_seconds": 48,
+    "format": "1080x1920, 24fps silent review animatic",
+    "approval_status": "Not approved",
+    "published": false,
+    "narration_status": "Script only; no recorded or synthesised voice",
+    "subtitle_status": "No speech-aligned subtitles without actual audio; supplied on-screen text and full script",
+    "word_count": 105
+  }
+]

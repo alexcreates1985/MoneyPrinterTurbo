@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-11-16",
+  "launch": "2026-11-25",
+  "actuals": {
+    "views": null,
+    "clicks": null,
+    "recorded_bookings": null,
+    "completed_bookings": null,
+    "earned_commissions": null,
+    "paid_commissions": null,
+    "guide_sales": null
+  },
+  "actuals_note": "Unavailable: no authenticated analytics or affiliate statement accessed this run. Null is not zero.",
+  "blockers": [
+    "Executable S$50 cash SELL quote with fees/minimum/denominations missing",
+    "Bangkok primary boat fare not retrieved",
+    "Narration, audio-aligned subtitles and per-video approval outstanding",
+    "Social analytics and affiliate payout evidence unavailable"
+  ],
+  "automation": "Existing weekly Travel Content Factory inspected; no changes or duplicate task created.",
+  "deployment": "Feature-branch records prepared; Codespace not deployed, reset or restarted. Private port status not retested; settings untouched.",
+  "production": "Three local silent 1080x1920 review animatics, 47.958333 seconds each; graphics inspected, ffprobe passed. Not final narrated exports.",
+  "latest_weekly_report": "weekly/2026-11-16/weekly-report.md",
+  "launch_status": "Proposal only; no public posting approved"
+}

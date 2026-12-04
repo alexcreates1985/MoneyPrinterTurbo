@@ -1,0 +1,158 @@
+{
+  "id": "TD-001",
+  "slot": "2026-11-25T19:30:00+08:00",
+  "pillar": "SGD50",
+  "title": "S$50 river day: Singapore vs Bangkok — the comparison we cannot finish yet",
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "FX-01",
+    "FX-02"
+  ],
+  "blocker": "Bangkok primary fare and executable S$50 cash quote missing. No cheaper-city verdict authorised.",
+  "script": "Can fifty Singapore dollars buy a better river day in Singapore or Bangkok? Singapore River Cruise lists twenty-eight dollars for a forty-minute adult ride. That leaves twenty-two dollars before food or getting there. Bangkok's tourist boat is a hop-on, hop-off service, so these are different experiences. Here is the catch: I have not verified its current fare from readable primary evidence, or a cash quote usable for exactly fifty Singapore dollars. A posted exchange rate is not enough when fees and minimums are unknown. So there is no honest winner yet. Save this checklist: ticket, cash received, fees, then the full basket.",
+  "beats": [
+    [
+      "S$50 river day",
+      "Singapore versus Bangkok: can we name a winner?",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Singapore: S$28",
+      "The operator lists a 40-minute adult river cruise.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "S$22 remains",
+      "That is before food and transport to the jetty.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Bangkok differs",
+      "Its tourist boat is a hop-on, hop-off service.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Compare fairly",
+      "These experiences are not identical products.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Fare unresolved",
+      "Readable primary evidence for Bangkok’s fare is still missing.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Cash unresolved",
+      "The latest ZeroEx board is dated 21 November.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "SELL ≠ guaranteed",
+      "Fees, minimum exchange and S$50 eligibility are unconfirmed.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "No conversion",
+      "An advertised rate is not confirmed cash in hand.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "No honest winner",
+      "We cannot yet call either full river day cheaper.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Check the basket",
+      "Ticket + transport + food + exchange fees.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Save this checklist",
+      "Verified prices first. A city ranking comes later.",
+      "Checked 23 Nov 2026"
+    ]
+  ],
+  "duration_seconds": 48,
+  "format": "1080x1920, 24fps; complete silent text-led review cut",
+  "approval_status": "Not approved",
+  "published": false,
+  "narration_status": "Deliberate silent edition; optional voice script retained",
+  "subtitle_status": "Timed editorial text supplied in VTT; no speech or alignment claim",
+  "word_count": 102,
+  "revision": "2026-11-23-r2",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.7916666666666665,
+      "hook": "S$50 river day",
+      "text": "Singapore versus Bangkok: can we name a winner?"
+    },
+    {
+      "start": 3.7916666666666665,
+      "end": 7.833333333333333,
+      "hook": "Singapore: S$28",
+      "text": "The operator lists a 40-minute adult river cruise."
+    },
+    {
+      "start": 7.833333333333333,
+      "end": 11.5,
+      "hook": "S$22 remains",
+      "text": "That is before food and transport to the jetty."
+    },
+    {
+      "start": 11.5,
+      "end": 15.291666666666666,
+      "hook": "Bangkok differs",
+      "text": "Its tourist boat is a hop-on, hop-off service."
+    },
+    {
+      "start": 15.291666666666666,
+      "end": 18.958333333333332,
+      "hook": "Compare fairly",
+      "text": "These experiences are not identical products."
+    },
+    {
+      "start": 18.958333333333332,
+      "end": 23.708333333333332,
+      "hook": "Fare unresolved",
+      "text": "Readable primary evidence for Bangkok’s fare is still missing."
+    },
+    {
+      "start": 23.708333333333332,
+      "end": 27.458333333333332,
+      "hook": "Cash unresolved",
+      "text": "The latest ZeroEx board is dated 21 November."
+    },
+    {
+      "start": 27.458333333333332,
+      "end": 32.208333333333336,
+      "hook": "SELL ≠ guaranteed",
+      "text": "Fees, minimum exchange and S$50 eligibility are unconfirmed."
+    },
+    {
+      "start": 32.208333333333336,
+      "end": 36.083333333333336,
+      "hook": "No conversion",
+      "text": "An advertised rate is not confirmed cash in hand."
+    },
+    {
+      "start": 36.083333333333336,
+      "end": 40.125,
+      "hook": "No honest winner",
+      "text": "We cannot yet call either full river day cheaper."
+    },
+    {
+      "start": 40.125,
+      "end": 43.708333333333336,
+      "hook": "Check the basket",
+      "text": "Ticket + transport + food + exchange fees."
+    },
+    {
+      "start": 43.708333333333336,
+      "end": 48.0,
+      "hook": "Save this checklist",
+      "text": "Verified prices first. A city ranking comes later."
+    }
+  ]
+}

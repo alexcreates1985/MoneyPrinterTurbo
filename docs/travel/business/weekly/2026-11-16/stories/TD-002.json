@@ -1,0 +1,51 @@
+{
+  "id": "TD-002",
+  "slot": "2026-11-27T19:30:00+08:00",
+  "pillar": "Price Intelligence",
+  "title": "Rome: when does the €8.50 day ticket beat singles?",
+  "source_ids": [
+    "SRC-03",
+    "SRC-04"
+  ],
+  "blocker": "Refresh fares near proposed slot; record narration and obtain per-video approval.",
+  "script": "Rome's day ticket can cost more than you need. ATAC lists a BIT ticket at one euro fifty, and the twenty-four-hour ticket at eight euros fifty. Five separately chargeable BIT tickets cost seven euros fifty. Six cost nine euros, so that is where the day ticket becomes cheaper. But count tickets, not every boarding: a BIT lasts one hundred minutes, with a single metro journey under its interchange rules. The day ticket runs from first validation and excludes the specified Fiumicino airport connections. Plan your actual journeys first. Save the five-versus-six test before buying. These are euro prices, not a Singapore-dollar cash conversion.",
+  "beats": [
+    [
+      "Rome ticket test",
+      "€8.50 or singles?",
+      "ATAC • checked 16 Nov 2026"
+    ],
+    [
+      "One BIT = €1.50",
+      "100-minute validity",
+      "Metro: single journey + interchange rules"
+    ],
+    [
+      "5 tickets = €7.50",
+      "Singles cost less",
+      "Separately chargeable BIT tickets"
+    ],
+    [
+      "6 tickets = €9.00",
+      "24h ticket: €8.50",
+      "Pass saves €0.50 in this example"
+    ],
+    [
+      "Count tickets",
+      "Not every boarding",
+      "Airport exclusions apply"
+    ],
+    [
+      "Save: five vs six",
+      "Plan first, then buy",
+      "EUR only • no SGD conversion"
+    ]
+  ],
+  "duration_seconds": 48,
+  "format": "1080x1920, 24fps silent review animatic",
+  "approval_status": "Not approved",
+  "published": false,
+  "narration_status": "Script only; no recorded or synthesised voice",
+  "subtitle_status": "No speech-aligned subtitles without actual audio; supplied on-screen text and full script",
+  "word_count": 103
+}

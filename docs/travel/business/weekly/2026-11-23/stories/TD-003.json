@@ -1,0 +1,157 @@
+{
+  "id": "TD-003",
+  "slot": "2026-11-29T12:30:00+08:00",
+  "pillar": "Budget Itinerary",
+  "title": "Singapore: three garden stops, S$0 admission",
+  "source_ids": [
+    "SRC-05",
+    "SRC-06",
+    "SRC-07"
+  ],
+  "blocker": "Refresh source/closures within 24h of final approval; mobile platform preview and explicit approval required. Silent edition needs no voiceover.",
+  "script": "A Singapore garden afternoon does not need an attraction ticket at every stop. Here is a three-stop plan at Gardens by the Bay. Start with Serene Garden, then explore World of Plants, and finish at Sun Pavilion. Their official pages list free admission. That makes the entry total zero dollars for these three stops. It does not make the whole day free: transport, food, drinks and any paid attractions are separate. Give yourself an unhurried afternoon rather than racing a stopwatch, and check closures and weather before leaving. This is a suggested sequence, not a timed walking route. Save it for your next low-spend afternoon.",
+  "beats": [
+    [
+      "Singapore afternoon",
+      "Three garden stops. Zero dollars in admission.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Start: Serene Garden",
+      "The official page lists free admission.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Then: World of Plants",
+      "This garden also has free admission.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Finish: Sun Pavilion",
+      "Its official admission price is free too.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Entry total: S$0",
+      "For these three stops only.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Not a free day",
+      "Transport, food and drinks are extra.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Optional extras",
+      "Paid attractions are outside this admission budget.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Take your time",
+      "Make it an unhurried afternoon.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Suggested sequence",
+      "This is not a timed or field-tested walking route.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Check before leaving",
+      "Look up closures and weather for your visit.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Leave a buffer",
+      "Adjust your plan if access or conditions change.",
+      "Checked 23 Nov 2026"
+    ],
+    [
+      "Save the three stops",
+      "Prices checked 23 November. Recheck before visiting.",
+      "Checked 23 Nov 2026"
+    ]
+  ],
+  "duration_seconds": 48,
+  "format": "1080x1920, 24fps; complete silent text-led review cut",
+  "approval_status": "Not approved",
+  "published": false,
+  "narration_status": "Deliberate silent edition; optional voice script retained",
+  "subtitle_status": "Timed editorial text supplied in VTT; no speech or alignment claim",
+  "word_count": 105,
+  "revision": "2026-11-23-r2",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.375,
+      "hook": "Singapore afternoon",
+      "text": "Three garden stops. Zero dollars in admission."
+    },
+    {
+      "start": 4.375,
+      "end": 8.333333333333334,
+      "hook": "Start: Serene Garden",
+      "text": "The official page lists free admission."
+    },
+    {
+      "start": 8.333333333333334,
+      "end": 12.166666666666666,
+      "hook": "Then: World of Plants",
+      "text": "This garden also has free admission."
+    },
+    {
+      "start": 12.166666666666666,
+      "end": 16.291666666666668,
+      "hook": "Finish: Sun Pavilion",
+      "text": "Its official admission price is free too."
+    },
+    {
+      "start": 16.291666666666668,
+      "end": 19.166666666666668,
+      "hook": "Entry total: S$0",
+      "text": "For these three stops only."
+    },
+    {
+      "start": 19.166666666666668,
+      "end": 22.625,
+      "hook": "Not a free day",
+      "text": "Transport, food and drinks are extra."
+    },
+    {
+      "start": 22.625,
+      "end": 27.083333333333332,
+      "hook": "Optional extras",
+      "text": "Paid attractions are outside this admission budget."
+    },
+    {
+      "start": 27.083333333333332,
+      "end": 30.083333333333332,
+      "hook": "Take your time",
+      "text": "Make it an unhurried afternoon."
+    },
+    {
+      "start": 30.083333333333332,
+      "end": 34.666666666666664,
+      "hook": "Suggested sequence",
+      "text": "This is not a timed or field-tested walking route."
+    },
+    {
+      "start": 34.666666666666664,
+      "end": 38.958333333333336,
+      "hook": "Check before leaving",
+      "text": "Look up closures and weather for your visit."
+    },
+    {
+      "start": 38.958333333333336,
+      "end": 43.166666666666664,
+      "hook": "Leave a buffer",
+      "text": "Adjust your plan if access or conditions change."
+    },
+    {
+      "start": 43.166666666666664,
+      "end": 48.0,
+      "hook": "Save the three stops",
+      "text": "Prices checked 23 November. Recheck before visiting."
+    }
+  ]
+}
